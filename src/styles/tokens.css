@@ -1,0 +1,20 @@
+:root {
+  --color-cosmic-black: #050611;
+  --color-midnight-navy: #0a1024;
+  --color-electric-violet: #8b5cf6;
+  --color-neon-purple: #a855f7;
+  --color-electric-cyan: #22d3ee;
+  --color-soft-blue: #60a5fa;
+  --color-ink-white: #f8fafc;
+  --color-ink-muted: #a5b4cf;
+
+  --glass-bg: rgba(10, 16, 36, 0.64);
+  --glass-bg-elevated: rgba(12, 20, 44, 0.78);
+  --glass-border: rgba(165, 180, 207, 0.14);
+  --glass-border-hover: rgba(34, 211, 238, 0.38);
+
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sora: 'Sora', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-tech: 'Orbitron', ui-monospace, monospace;
+}
